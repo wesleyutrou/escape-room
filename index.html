@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>A Porta que Não Existia</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0c1614;color:#f1e6cc;font-family:"Alegreya Sans",system-ui,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block}
+#capa{position:fixed;inset:0;display:grid;align-content:center;justify-items:center;gap:16px;text-align:center;padding:24px;background:#0c1614d9}
+#capa h1{font:400 clamp(40px,7vw,88px)/1 "IM Fell English SC",Georgia,serif;margin:0;max-width:11em;text-wrap:balance}
+#capa p{font-size:clamp(18px,1.8vw,22px);line-height:1.45;max-width:32em;margin:0 0 10px;text-wrap:balance}
+#capa button{font:700 21px "Alegreya Sans",sans-serif;padding:13px 30px;border-radius:4px;border:2px solid #d9a441;background:#d9a441;color:#1a1408;cursor:pointer}
+#capa button:hover{background:#ecbd62}#capa button.b{background:transparent;color:#f1e6cc}#capa button.b:hover{background:#d9a44126}
+button:focus-visible{outline:3px solid #7ff0d0;outline-offset:3px}
+#fala{position:fixed;left:0;right:0;bottom:6vh;text-align:center;font-size:clamp(19px,2vw,26px);font-weight:500;pointer-events:none;padding:0 24px;text-shadow:0 2px 8px #000,0 0 2px #000;text-wrap:balance}
+#dica{position:fixed;top:18px;right:20px;font:700 17px "Alegreya Sans",sans-serif;padding:9px 18px;border-radius:4px;border:1px solid #d9a441;background:#0c1614cc;color:#f1e6cc;cursor:pointer}
+[hidden]{display:none!important}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="fala"></div>
+<button id="dica" hidden>Pedir uma dica</button>
+<div id="capa">
+<h1>A Porta que Não Existia</h1>
+<p id="texto">Uma porta de pedra apareceu na parede. Descubra como abri-la.</p>
+<button id="ar" hidden>Jogar no meu quarto</button>
+<button id="pc" class="b">Jogar na tela</button>
+</div>
+<script type="module" src="escape.js"></script>
+</body>
+</html>
